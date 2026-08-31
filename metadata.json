@@ -1,0 +1,6 @@
+{
+  "name": "Haven Property Booking",
+  "description": "Real estate and holiday property booking platform across 5 premier towns with interactive authentication, property discovery, booking reservation, and payment processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

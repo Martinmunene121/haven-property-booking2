@@ -4,7 +4,7 @@ WORKDIR /app
 COPY ../backend/pom.xml .
 RUN mvn dependency:go-offline
 COPY ../backend ./src
-RUN mvn clean package -DskipTests
+RUN mvn clean package -DskipTests 
 
 # Runtime stage
 FROM tomcat:9.0.120-jdk25-temurin
